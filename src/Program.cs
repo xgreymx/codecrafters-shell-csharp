@@ -1,10 +1,19 @@
+using CodeCrafters.Shell.src.Utils;
+
 class Program
 {
     static void Main()
     {
-        Console.Write("$ ");
-        string inputCommand = Console.ReadLine() ?? "xyz";
+        while (true)
+        {
+            string input = REPL.Input();
 
-        Console.WriteLine($"{inputCommand}: command not found");
+            if (input == "exit")
+            {
+                break;
+            }
+
+            Console.WriteLine($"{input}: command not found");
+        }
     }
 }
