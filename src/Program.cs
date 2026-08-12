@@ -5,6 +5,8 @@ class Program
     static void Main()
     {
         string ECHO = "echo ";
+        string TYPE = "type ";
+        string[] availableCommands = ["exit", "echo", "type"];
 
         while (true)
         {
@@ -17,9 +19,13 @@ class Program
 
             if (input.StartsWith(ECHO))
             {
-
-
                 Console.WriteLine(input.Remove(0, ECHO.Length));
+                continue;
+            }
+
+            if (input.StartsWith(TYPE))
+            {
+                Console.WriteLine($"{input.Remove(0, TYPE.Length)} is a shell builtin");
                 continue;
             }
 

@@ -6,7 +6,7 @@
         {
             Console.Write("$ ");
             string input = Console.ReadLine() ?? "";
-            return input;
+            return input.Trim().ToLower();
         }
     }
 }
