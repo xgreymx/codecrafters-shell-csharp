@@ -32,6 +32,10 @@ class Program
                     Console.WriteLine($"{input.Remove(0, TYPE.Length)} is a shell builtin");
                     continue;
                 }
+                else
+                {
+                    Console.WriteLine($"{command}: command not found");
+                }
             }
 
 
