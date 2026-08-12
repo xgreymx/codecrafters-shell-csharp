@@ -35,6 +35,7 @@ class Program
                 else
                 {
                     Console.WriteLine($"{command}: not found");
+                    continue;
                 }
             }
 
