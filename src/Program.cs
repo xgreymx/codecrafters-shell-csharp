@@ -25,9 +25,15 @@ class Program
 
             if (input.StartsWith(TYPE))
             {
-                Console.WriteLine($"{input.Remove(0, TYPE.Length)} is a shell builtin");
-                continue;
+                string command = input.Remove(0, TYPE.Length);
+
+                if (availableCommands.Contains(command))
+                {
+                    Console.WriteLine($"{input.Remove(0, TYPE.Length)} is a shell builtin");
+                    continue;
+                }
             }
+
 
             Console.WriteLine($"{input}: command not found");
         }
